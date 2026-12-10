@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T14:54:40+09:00",
-  "generated_at_display": "2026-12-09 14:54 JST",
+  "generated_at": "2026-12-10T18:47:11+09:00",
+  "generated_at_display": "2026-12-10 18:47 JST",
   "primary_source": "BIS Central bank policy rates (WS_CBPOL)",
   "primary_source_url": "https://www.bis.org/statistics/cbpol.htm",
   "bis_ok": true,
@@ -8,6 +8,8 @@
   "missing": [],
   "meetings_stale": [
     "AUD",
+    "NZD",
+    "CAD",
     "ZAR",
     "TRY",
     "MXN"
