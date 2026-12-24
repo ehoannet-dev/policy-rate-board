@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-23T10:28:51+09:00",
-  "generated_at_display": "2026-12-23 10:28 JST",
+  "generated_at": "2026-12-24T10:33:06+09:00",
+  "generated_at_display": "2026-12-24 10:33 JST",
   "primary_source": "BIS Central bank policy rates (WS_CBPOL)",
   "primary_source_url": "https://www.bis.org/statistics/cbpol.htm",
-  "bis_ok": true,
-  "bis_error": null,
-  "missing": [],
+  "bis_ok": false,
+  "bis_error": "HTTPError: HTTP Error 503: Service Unavailable",
+  "missing": [
+    "USD",
+    "EUR",
+    "JPY",
+    "GBP",
+    "AUD",
+    "NZD",
+    "CAD",
+    "CHF",
+    "ZAR",
+    "TRY",
+    "MXN"
+  ],
   "meetings_stale": [
     "USD",
     "EUR",
@@ -28,7 +40,7 @@
       "rate": 36.0,
       "label": "36.00",
       "changed_on": "2026-10-23",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     },
     {
@@ -39,7 +51,7 @@
       "rate": 7.25,
       "label": "7.25",
       "changed_on": "2026-09-25",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     },
     {
@@ -50,7 +62,7 @@
       "rate": 6.25,
       "label": "6.25",
       "changed_on": "2026-11-06",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     },
     {
@@ -61,7 +73,7 @@
       "rate": 4.85,
       "label": "4.85",
       "changed_on": "2026-11-04",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     },
     {
@@ -72,7 +84,7 @@
       "rate": 4.125,
       "label": "4.12",
       "changed_on": "2026-12-10",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     },
     {
@@ -83,7 +95,7 @@
       "rate": 4.0,
       "label": "4.00",
       "changed_on": "2026-11-05",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     },
     {
@@ -94,7 +106,7 @@
       "rate": 3.0,
       "label": "3.00",
       "changed_on": "2026-12-10",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     },
     {
@@ -105,7 +117,7 @@
       "rate": 2.75,
       "label": "2.75",
       "changed_on": "2026-12-10",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     },
     {
@@ -116,7 +128,7 @@
       "rate": 2.5,
       "label": "2.50",
       "changed_on": "2026-09-16",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     },
     {
@@ -127,7 +139,7 @@
       "rate": 1.25,
       "label": "1.25",
       "changed_on": "2026-09-24",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     },
     {
@@ -138,7 +150,7 @@
       "rate": 0.0,
       "label": "0.00",
       "changed_on": "2025-06-20",
-      "source": "BIS",
+      "source": "前回値",
       "note": null
     }
   ]
